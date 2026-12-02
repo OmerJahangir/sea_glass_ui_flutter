@@ -5,6 +5,7 @@
   deprecated `package:flutter/material.dart` library. Apps that use
   `SeaGlassMaterialTheme` or `SeaGlassPalette.fromColorScheme` should import
   `package:material_ui/material_ui.dart` as well.
+* Animated showcase GIF in the README and pub.dev screenshots.
 * Shorter package description, within pub.dev's 60–180 character limit.
 
 ## 0.1.1

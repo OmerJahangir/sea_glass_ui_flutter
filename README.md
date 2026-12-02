@@ -6,6 +6,9 @@ Wrap any widget in sea glass, or use the ready-made buttons and surfaces.
 A Flutter port of [Sea Glass for Compose](https://github.com/mttmcknn/sea-glass)
 by Matt McKenna. The contour, geometry and lighting model follow the original.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/OmerJahangir/sea_glass_ui_flutter/main/screenshots/00_showcase.gif" width="300" alt="Animated demo: a music player built from sea glass, with drifting pigments">
+</p>
 <p>
   <img src="https://raw.githubusercontent.com/OmerJahangir/sea_glass_ui_flutter/main/screenshots/01_gallery.png" width="260" alt="Sea glass buttons and surfaces">
   <img src="https://raw.githubusercontent.com/OmerJahangir/sea_glass_ui_flutter/main/screenshots/03_playground.png" width="260" alt="Playground controls">

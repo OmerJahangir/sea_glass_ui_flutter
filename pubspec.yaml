@@ -27,6 +27,8 @@ platforms:
   windows:
 
 screenshots:
+  - description: A self-running music player demo built from sea glass.
+    path: screenshots/00_showcase.gif
   - description: Sea glass buttons, a toolbar and surfaces in five pigments.
     path: screenshots/01_gallery.png
   - description: Seeded tumble gives every piece its own wonky outline.
