@@ -4,7 +4,7 @@
 // (https://github.com/mttmcknn/sea-glass), licensed under Apache-2.0.
 // Modified for Flutter by Omer Jahangir, 2026.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'theme.dart';
 

@@ -1,3 +1,12 @@
+## 0.2.0
+
+* **Breaking:** requires Flutter 3.47.0 / Dart 3.13.0 or newer.
+* Material widgets now come from the `material_ui` package instead of the
+  deprecated `package:flutter/material.dart` library. Apps that use
+  `SeaGlassMaterialTheme` or `SeaGlassPalette.fromColorScheme` should import
+  `package:material_ui/material_ui.dart` as well.
+* Shorter package description, within pub.dev's 60–180 character limit.
+
 ## 0.1.1
 
 * Attribution: each file adapted from Sea Glass for Compose now states what it

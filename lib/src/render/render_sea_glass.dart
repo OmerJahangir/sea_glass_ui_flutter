@@ -78,16 +78,12 @@ class RenderSeaGlass extends RenderProxyBox {
   /// Creates the render object.
   RenderSeaGlass({
     required SeaGlassStyle style,
-    required SeaGlassPalette palette,
-    required SeaGlassShape shape,
-    required bool clipContent,
-    Color? focusColor,
+    required this._palette,
+    required this._shape,
+    required this._clipContent,
+    this._focusColor,
     RenderBox? child,
   }) : _style = style.normalized(),
-       _palette = palette,
-       _shape = shape,
-       _clipContent = clipContent,
-       _focusColor = focusColor,
        super(child);
 
   SeaGlassStyle _style;
